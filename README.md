@@ -6,21 +6,22 @@
 
 | 文件 | 用途 |
 |---|---|
-| [`METHOD.md`](METHOD.md) | 方法本身：九步、每一步为什么存在、已知的局限。给人读的。 |
-| [`skills/two-person-design/SKILL.md`](skills/two-person-design/SKILL.md) | Claude Code skill：在任何项目里输入 `/two-person-design` 就按这九步走。 |
+| [`METHOD.md`](METHOD.md) | 方法本身：十步、每一步为什么存在、已知的局限。给人读的。 |
+| [`skills/two-person-design/SKILL.md`](skills/two-person-design/SKILL.md) | Claude Code skill：在任何项目里输入 `/two-person-design` 就按这十步走。 |
 | [`examples/shared-balcony.md`](examples/shared-balcony.md) | 一个编出来的完整例子：两个室友共用一个阳台。 |
 
-## 九步一览
+## 十步一览
 
 1. 需求墙：一条需求一张卡，保留原话
-2. Kano 分级：每人最多两条"必须有"
-3. 两个人各一句工作故事
-4. 一个 How might we 问题装下两人
-5. 时刻检查：日常、晚上、它动起来的时候……
-6. 整体描述：一两句话，冲突先在时间或空间上分开
-7. 逐条决定：必须项先来，用说话人自己的词命名新部件
-8. 诚实的形状：没人要过的，一样不加
-9. 出图：只读这一份说法
+2. 参与者和关系：谁和谁会相遇，会出什么事，推出一件事
+3. Kano 分级：每人最多两条"必须有"
+4. 两个人各一句工作故事
+5. 一个 How might we 问题装下两人
+6. 时刻检查：日常、晚上、它动起来的时候……
+7. 整体描述：一两句话，冲突先在时间或空间上分开
+8. 逐条决定：必须项先来，用说话人自己的词命名新部件
+9. 诚实的形状：没人要过的，一样不加
+10. 出图：只读这一份说法
 
 ## 在别的项目里用
 
