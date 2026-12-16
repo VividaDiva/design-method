@@ -2,5 +2,6 @@
   "name": "design-method",
   "description": "Two people, one design: turn what two people each need into one design both can accept.",
   "version": "0.1.0",
+  "license": "MIT",
   "author": { "name": "VividaDiva" }
 }

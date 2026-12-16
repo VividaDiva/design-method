@@ -1,58 +1,68 @@
 # design-method
 
-把**两个人各自的需求**变成**一个两人都能接受的设计**的方法。它来自 Two Worlds Bridge 研究（哈佛 MDE 论文，2026），在研究里用来让 AI 替两个人设计一座桥；这里去掉了桥，换成了通用的写法。
+[中文](README.zh.md)
 
-## 里面有什么
+Turn what **two people each need** into **one design both can accept**.
 
-| 文件 | 用途 |
-|---|---|
-| [`METHOD.md`](METHOD.md) | 方法本身：十步、每一步为什么存在、已知的局限。给人读的。 |
-| [`skills/two-person-design/SKILL.md`](skills/two-person-design/SKILL.md) | Claude Code skill：在任何项目里输入 `/two-person-design` 就按这十步走。 |
-| [`examples/shared-balcony.md`](examples/shared-balcony.md) | 一个编出来的完整例子：两个室友共用一个阳台。 |
+Give it what two people said about one shared thing: a space, a product, a service or a feature. It works through ten steps and gives you one concept, a parts list, and a prompt for a sketch. Every part points back to something a person said.
 
-## 十步一览
+The method comes from Two Worlds Bridge, a 2026 Harvard MDE thesis project in which an AI designs a bridge for two people. This version works for things other than bridges.
 
-1. 需求墙：一条需求一张卡，保留原话
-2. 参与者和关系：谁和谁会相遇，会出什么事，推出一件事
-3. Kano 分级：每人最多两条"必须有"
-4. 两个人各一句工作故事
-5. 一个 How might we 问题装下两人
-6. 时刻检查：日常、晚上、它动起来的时候……
-7. 整体描述：一两句话，冲突先在时间或空间上分开
-8. 逐条决定：必须项先来，用说话人自己的词命名新部件
-9. 诚实的形状：没人要过的，一样不加
-10. 出图：只读这一份说法
+## Install
 
-## 在别的项目里用
-
-**方式一：作为插件安装（任何电脑、任何项目）**
-
-在 Claude Code 里依次输入：
+In Claude Code, run these one at a time:
 
 ```
 /plugin marketplace add VividaDiva/design-method
+```
+
+```
 /plugin install design-method@design-method
 ```
 
-之后输入 `/design-method:two-person-design`，再贴上两个人说的话。更新方法后，用 `/plugin marketplace update design-method` 拉取新版本。
+Then type `/design-method:two-person-design` and paste what the two people said. For example:
 
-**方式二：本机所有项目直接用**
-
-```bash
-git clone https://github.com/VividaDiva/design-method.git ~/Documents/GitHub/design-method
-mkdir -p ~/.claude/skills && ln -s ~/Documents/GitHub/design-method/skills/two-person-design ~/.claude/skills/two-person-design
+```
+/design-method:two-person-design
+Person A: "I want to grow herbs on the balcony. They need morning sun."
+Person B: "I work out there at night, so I need a socket and a light."
 ```
 
-之后输入 `/two-person-design`。改了仓库里的 SKILL.md 就立刻生效。
+To get a newer version later, run `/plugin marketplace update design-method`.
 
-**方式三：只给某个项目用**
+To use it in one project only, copy `skills/two-person-design/` into that project's `.claude/skills/` folder. The command is then `/two-person-design`.
 
-把 `skills/two-person-design/` 复制到那个项目的 `.claude/skills/` 下，随项目一起提交。
+## The ten steps
 
-## 隐私
+1. **Needs wall.** One card per need, with the exact words kept.
+2. **Actors and relations.** Who meets whom, what could go wrong, and the one thing the design must do about it.
+3. **Kano.** Grade each need. At most two musts per person.
+4. **Stories.** One job story per person.
+5. **How might we.** One question that holds both stories.
+6. **Moments.** Check ordinary use, night, busy hours, and when it moves.
+7. **The whole.** One or two sentences. Separate conflicts in time or space first.
+8. **Decide every card.** Musts first. New parts are named in the speaker's own words.
+9. **Honest shape.** Nothing that nobody asked for.
+10. **Brief for the picture.** The image model reads only this one description.
 
-这个仓库**不包含**任何研究参与者的数据：没有原话、名字和图片。例子都是编的。研究数据另存，不进这个仓库。
+## Files
 
-## 出处
+| File | What it is | Language |
+|---|---|---|
+| [`skills/two-person-design/SKILL.md`](skills/two-person-design/SKILL.md) | The skill, with full instructions for each step | English |
+| [`METHOD.md`](METHOD.md) | Why each step exists, and the known limits | Chinese |
+| [`examples/shared-balcony.md`](examples/shared-balcony.md) | An invented example, worked through all ten steps | Chinese |
 
-研究系统里对应的实现：`two-worlds-bridge` 仓库，标签 `toolkit-2026-11`，文件 `agents/usertest/builder.mjs`。
+## Known limits
+
+- Separating two people's parts is not enough. The drawing must also show whose part is whose.
+- A moving part must still look safe and complete while it moves.
+- Image models can still break the description, for example by drawing people in a car lane. Check the picture against step 6.
+
+## Privacy
+
+The skill and the example contain no participant data. The example is invented. The study system and its data are kept in a separate private repository.
+
+## License
+
+[MIT](LICENSE)
