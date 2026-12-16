@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this method or skill, please cite it as below."
+title: "design-method: two people, one design"
+abstract: "A ten-step method and Claude Code skill that turns what two people each need into one design both can accept."
+type: software
+authors:
+  - given-names: Jing
+    family-names: Qiao
+    website: "https://jingqiao.io/"
+version: 0.1.0
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/VividaDiva/design-method"
+url: "https://jingqiao.io/human-ai-collaboration"
+keywords:
+  - co-design
+  - human-AI collaboration
+  - design methods
+  - Claude Code

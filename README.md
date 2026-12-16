@@ -63,6 +63,10 @@ To use it in one project only, copy `skills/two-person-design/` into that projec
 
 The skill and the example contain no participant data. The example is invented. The study system and its data are kept in a separate private repository.
 
+## Cite
+
+Use the "Cite this repository" button on GitHub, or [`CITATION.cff`](CITATION.cff).
+
 ## License
 
 [MIT](LICENSE)
