@@ -1,4 +1,4 @@
-# design-method
+# needs-to-design
 
 [中文](README.zh.md)
 
@@ -13,22 +13,22 @@ The method comes from Two Worlds Bridge, a 2026 Harvard MDE thesis project in wh
 In Claude Code, run these one at a time:
 
 ```
-/plugin marketplace add VividaDiva/design-method
+/plugin marketplace add VividaDiva/needs-to-design
 ```
 
 ```
-/plugin install design-method@design-method
+/plugin install needs-to-design@needs-to-design
 ```
 
-Then type `/design-method:two-person-design` and paste what the two people said. For example:
+Then type `/needs-to-design:two-person-design` and paste what the two people said. For example:
 
 ```
-/design-method:two-person-design
+/needs-to-design:two-person-design
 Person A: "I want to grow herbs on the balcony. They need morning sun."
 Person B: "I work out there at night, so I need a socket and a light."
 ```
 
-To get a newer version later, run `/plugin marketplace update design-method`.
+To get a newer version later, run `/plugin marketplace update needs-to-design`.
 
 To use it in one project only, copy `skills/two-person-design/` into that project's `.claude/skills/` folder. The command is then `/two-person-design`.
 

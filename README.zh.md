@@ -1,4 +1,4 @@
-# design-method
+# needs-to-design
 
 [English](README.md)
 
@@ -32,17 +32,17 @@
 在 Claude Code 里依次输入：
 
 ```
-/plugin marketplace add VividaDiva/design-method
-/plugin install design-method@design-method
+/plugin marketplace add VividaDiva/needs-to-design
+/plugin install needs-to-design@needs-to-design
 ```
 
-之后输入 `/design-method:two-person-design`，再贴上两个人说的话。更新方法后，用 `/plugin marketplace update design-method` 拉取新版本。
+之后输入 `/needs-to-design:two-person-design`，再贴上两个人说的话。更新方法后，用 `/plugin marketplace update needs-to-design` 拉取新版本。
 
 **方式二：本机所有项目直接用**
 
 ```bash
-git clone https://github.com/VividaDiva/design-method.git ~/Documents/GitHub/design-method
-mkdir -p ~/.claude/skills && ln -s ~/Documents/GitHub/design-method/skills/two-person-design ~/.claude/skills/two-person-design
+git clone https://github.com/VividaDiva/needs-to-design.git ~/Documents/GitHub/needs-to-design
+mkdir -p ~/.claude/skills && ln -s ~/Documents/GitHub/needs-to-design/skills/two-person-design ~/.claude/skills/two-person-design
 ```
 
 之后输入 `/two-person-design`。改了仓库里的 SKILL.md 就立刻生效。

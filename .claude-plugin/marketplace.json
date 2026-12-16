@@ -1,9 +1,9 @@
 {
-  "name": "design-method",
+  "name": "needs-to-design",
   "owner": { "name": "VividaDiva" },
   "plugins": [
     {
-      "name": "design-method",
+      "name": "needs-to-design",
       "source": "./",
       "description": "Two people, one design: needs wall, Kano, stories, how-might-we, moments, one whole, must-first decisions, honest shape."
     }
